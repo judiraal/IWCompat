@@ -1,0 +1,6 @@
+{
+  "parent": "immersivewilderness:block/zinc_retort",
+  "textures": {
+    "front": "immersivewilderness:block/zinc_retort_side_worn"
+  }
+}

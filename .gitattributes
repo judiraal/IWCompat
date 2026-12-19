@@ -1,0 +1,6 @@
+* text=auto eol=lf
+gradlew text eol=lf
+*.jar binary
+*.png binary
+*.nbt binary
+/art/candidates export-ignore

@@ -1,0 +1,23 @@
+{
+  "item.immersivewilderness.zinc_calcine": "Zinc Calcine",
+  "item.immersivewilderness.hot_iron_bloom": "Hot Iron Bloom",
+  "item.immersivewilderness.unfired_zinc_retort": "Unfired Ceramic Retort",
+  "item.immersivewilderness.zinc_retort": "Ceramic Retort",
+  "tooltip.immersivewilderness.hot_iron_bloom.workable": "Workable for about one minute after leaving a hot smelter.",
+  "tooltip.immersivewilderness.hot_iron_bloom.reheat": "If it cools, reheat the bloom to at least 1100°C before hammering.",
+  "message.immersivewilderness.hot_iron_bloom.cooled": "The bloom has cooled; remove and reheat it.",
+  "block.immersivewilderness.zinc_retort": "Ceramic Retort",
+  "block.immersivewilderness.zinc_retort_bank": "Retort Bank",
+  "tooltip.immersivewilderness.ceramic_retort.place": "Fits atop a Retort Bank.",
+  "tooltip.immersivewilderness.ceramic_retort.uses": "%s of %s batches remain.",
+  "tooltip.immersivewilderness.retort_bank.use": "Set beside an alloy smelter to catch vapour.",
+  "jei.immersivewilderness.retorting.title": "Retorting",
+  "jei.immersivewilderness.retorting.charge": "Roasted charge",
+  "jei.immersivewilderness.retorting.reductant": "Reducing agent",
+  "jei.immersivewilderness.retorting.retort": "Mount above the bank",
+  "jei.immersivewilderness.retorting.fuel": "Smelter fuel",
+  "jei.immersivewilderness.retorting.smelter": "All charge, fuel, and output stay here",
+  "jei.immersivewilderness.retorting.bank": "Set beside the alloy smelter",
+  "jei.immersivewilderness.retorting.heat": "Needs %s°C",
+  "jei.immersivewilderness.retorting.assembly": "Assembly"
+}

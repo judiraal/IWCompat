@@ -1,0 +1,9 @@
+{
+  "parent": "immersivewilderness:block/zinc_retort",
+  "textures": {
+    "end": "immersivewilderness:block/unfired_retort_end",
+    "front": "immersivewilderness:block/unfired_retort_side",
+    "particle": "immersivewilderness:block/unfired_retort_side",
+    "side": "immersivewilderness:block/unfired_retort_side"
+  }
+}

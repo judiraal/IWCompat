@@ -1,0 +1,17 @@
+{
+  "parent": "immersivewilderness:block/zinc_retort",
+  "overrides": [
+    {
+      "predicate": {
+        "damage": 0.5
+      },
+      "model": "immersivewilderness:item/zinc_retort_worn"
+    },
+    {
+      "predicate": {
+        "damage": 0.75
+      },
+      "model": "immersivewilderness:item/zinc_retort_cracked"
+    }
+  ]
+}

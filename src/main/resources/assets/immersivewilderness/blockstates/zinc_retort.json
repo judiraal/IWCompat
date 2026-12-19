@@ -1,0 +1,49 @@
+{
+  "variants": {
+    "facing=east,wear=0": {
+      "model": "immersivewilderness:block/zinc_retort",
+      "y": 90
+    },
+    "facing=east,wear=1": {
+      "model": "immersivewilderness:block/zinc_retort_worn",
+      "y": 90
+    },
+    "facing=east,wear=2": {
+      "model": "immersivewilderness:block/zinc_retort_cracked",
+      "y": 90
+    },
+    "facing=north,wear=0": {
+      "model": "immersivewilderness:block/zinc_retort"
+    },
+    "facing=north,wear=1": {
+      "model": "immersivewilderness:block/zinc_retort_worn"
+    },
+    "facing=north,wear=2": {
+      "model": "immersivewilderness:block/zinc_retort_cracked"
+    },
+    "facing=south,wear=0": {
+      "model": "immersivewilderness:block/zinc_retort",
+      "y": 180
+    },
+    "facing=south,wear=1": {
+      "model": "immersivewilderness:block/zinc_retort_worn",
+      "y": 180
+    },
+    "facing=south,wear=2": {
+      "model": "immersivewilderness:block/zinc_retort_cracked",
+      "y": 180
+    },
+    "facing=west,wear=0": {
+      "model": "immersivewilderness:block/zinc_retort",
+      "y": 270
+    },
+    "facing=west,wear=1": {
+      "model": "immersivewilderness:block/zinc_retort_worn",
+      "y": 270
+    },
+    "facing=west,wear=2": {
+      "model": "immersivewilderness:block/zinc_retort_cracked",
+      "y": 270
+    }
+  }
+}

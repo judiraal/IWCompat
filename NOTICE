@@ -1,0 +1,22 @@
+Immersive Wilderness Compatibility (IWCompat)
+Copyright (c) 2026 Judiraal
+GPL-3.0-only. See LICENSE. The Gradle wrapper is Apache-2.0.
+
+Integrates separately installed components. These retain their original
+licenses and are not included in IWCompat.
+
+- YTech 1.21.1-0.10.13 by Yanny, GPLv3. https://github.com/yanny7/YTech
+  IWCompat adds integration hooks for the machine, anvil and smelter.
+- Alex's Mobs Unofficial Port 1.22.17 by Raguto and the Alex's Mobs
+  contributors, GPLv3. https://github.com/Raguto/AlexsMobs-1.21.1
+  IWCompat supplies seven missing spawn registrations for this port.
+- Citadel Unofficial Port 2.7.6 by Raguto and the Citadel contributors,
+  LGPLv3. https://github.com/Raguto/Citadel-1.21.1
+- NeoForge by The NeoForged Team, LGPL 2.1. https://github.com/neoforged/NeoForge
+- Just Enough Items by mezz and contributors, MIT. https://github.com/mezz/JustEnoughItems
+
+See third-party/ for the LGPL texts. The GPLv3 text is in LICENSE. The
+separately installed libraries can be replaced with compatible builds.
+Game and YTech assets are read from the player's installation at runtime.
+Not an official Minecraft product. Not approved by or associated with
+Mojang or Microsoft.

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "immersivewilderness:item/zinc_calcine"
+  }
+}

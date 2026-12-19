@@ -1,0 +1,7 @@
+{
+  "sources": [
+    { "type": "iwcompat:cold_bloom" },
+    { "type": "iwcompat:block_detail", "sprite": "immersivewilderness:block/zinc_retort_bank_front", "base": "ytech:block/bricks" },
+    { "type": "iwcompat:block_detail", "sprite": "immersivewilderness:block/zinc_retort_bank_front_lit", "base": "ytech:block/bricks" }
+  ]
+}
